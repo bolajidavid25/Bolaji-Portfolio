@@ -55,6 +55,10 @@ export const metadata: Metadata = {
     title: `${profile.name} — ${profile.role}`,
     description: "Cross-platform mobile & web application developer from Ibadan, Nigeria.",
   },
+  icons: {
+    icon: "/favicon.jpg",
+    apple: "/favicon.jpg",
+  },
 };
 
 const jsonLd = {

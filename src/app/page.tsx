@@ -175,7 +175,14 @@ function FeaturedProjectCard({
               <span className="text-xs text-[rgb(var(--muted))]">{String(index + 1).padStart(2, "0")}</span>
             </div>
 
-            <h3 className="text-2xl font-bold tracking-tight">{project.title}</h3>
+            {project.links.live ? (
+              <a href={project.links.live} target="_blank" rel="noopener noreferrer" className="group/title inline-flex items-center gap-2">
+                <h3 className="text-2xl font-bold tracking-tight group-hover/title:text-[rgb(var(--accentA))] transition-colors">{project.title}</h3>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="opacity-0 group-hover/title:opacity-100 transition-opacity text-[rgb(var(--accentA))]" aria-hidden><path d="M7 17L17 7" /><path d="M7 7h10v10" /></svg>
+              </a>
+            ) : (
+              <h3 className="text-2xl font-bold tracking-tight">{project.title}</h3>
+            )}
 
             <p className="text-sm leading-relaxed text-[rgb(var(--muted))]">{project.summary}</p>
 
@@ -200,6 +207,16 @@ function FeaturedProjectCard({
                     <path d="M9 18c-4.51 2-5-2-7-2" />
                   </svg>
                   GitHub
+                </a>
+              ) : null}
+              {project.links.live ? (
+                <a href={project.links.live} target="_blank" rel="noopener noreferrer" className="btn-outline text-xs">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                  Live Demo
                 </a>
               ) : null}
             </div>
@@ -276,6 +293,8 @@ export default function Home() {
         <div className="bg-grid absolute inset-0 opacity-20" aria-hidden />
 
         <div className="relative mx-auto w-full max-w-6xl px-5 py-20 md:px-8">
+
+
           <div className="grid items-center gap-12 lg:grid-cols-2">
 
             {/* Left */}
