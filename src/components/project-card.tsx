@@ -105,6 +105,17 @@ export function ProjectCard({
               GitHub
             </Link>
           ) : null}
+          {project.links.live ? (
+            <Link
+              href={project.links.live}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 rounded-full px-3 py-2 hover:bg-[color-mix(in_oklab,rgb(var(--card))_75%,transparent)] transition"
+            >
+              <ExternalLink className="h-4 w-4" />
+              Live Demo
+            </Link>
+          ) : null}
           {hasScreenshots ? (
             <button
               onClick={() => setIsPreviewOpen(true)}

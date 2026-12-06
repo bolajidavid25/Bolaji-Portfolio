@@ -204,5 +204,73 @@ export const projects: Project[] = [
     },
     featured: true,
   },
+  {
+    slug: "ticketify",
+    title: "Ticketify",
+    summary:
+      "Student-focused campus event discovery and ticketing platform featuring fair ticket allocation, automated waitlists, QR-coded tickets, and in-app notifications.",
+    problem:
+      "Campus events often suffer from disorganized ticket drops, duplicate claims, and unfair seat reallocation when attendees cancel.",
+    solution:
+      "Built a full-stack Next.js 16 and Payload CMS 4 platform backed by PostgreSQL with server-side Student ID verification, one-ticket-per-student enforcement, transactional booking, and automatic waitlist promotion.",
+    features: [
+      "Campus event discovery with real-time seat availability",
+      "Student ID validation & one-active-ticket-per-event enforcement",
+      "Automatic waitlist seat allocation on ticket cancellation",
+      "QR-coded digital tickets and account-scoped notifications",
+      "Role-separated student accounts and Payload CMS admin portal",
+    ],
+    preview:
+      "Campus event ticketing platform with fair seat claims, waitlist automation, and QR tickets.",
+    image: "/projects/ticketify.jpg",
+    screenshots: [
+      {
+        src: "/projects/ticketify.jpg",
+        caption: "Homepage — Campus event drops hero with waitlist and seat discovery",
+        orientation: "landscape",
+      },
+    ],
+    category: "Next.js",
+    tech: ["Next.js 16", "React 19", "TypeScript", "Payload CMS", "PostgreSQL", "Tailwind CSS"],
+    links: {
+      github: "https://github.com/bolajidavid25/Ticketify",
+      live: "https://ticketify-xtws.onrender.com/",
+    },
+    featured: true,
+  },
+  {
+    slug: "healthitude",
+    title: "Healthitude",
+    summary:
+      "Connected digital healthcare platform unifying patients, verified doctors, nurses, pharmacists, and administrators for continuous care and telemedicine.",
+    problem:
+      "Patients and healthcare professionals often rely on fragmented tools for consultations, prescriptions, medical records, and urgent clinical escalations.",
+    solution:
+      "Built a full-stack React 19, TypeScript, and Express/Prisma platform backed by PostgreSQL with verified clinician gating, CSRF-protected APIs, live appointment workflows, and break-glass emergency access.",
+    features: [
+      "Verified clinician discovery and live appointment booking",
+      "Patient & verified Doctor dashboards with clinical record authoring",
+      "Active prescription issuance and 7-day medication adherence tracking",
+      "Break-Glass emergency escalation with immutable audit logging",
+      "Firebase authentication, role-based access control, and CSRF protection",
+    ],
+    preview:
+      "Connected healthcare platform uniting patients, verified clinicians, prescriptions, and telemedicine.",
+    image: "/projects/healthitude.jpg",
+    screenshots: [
+      {
+        src: "/projects/healthitude.jpg",
+        caption: "Homepage — Connected healthcare platform for patients and verified professionals",
+        orientation: "landscape",
+      },
+    ],
+    category: "React",
+    tech: ["React 19", "TypeScript", "Vite", "Tailwind CSS", "Express", "Prisma", "PostgreSQL", "Firebase"],
+    links: {
+      github: "https://github.com/bolajidavid25/Healthitude-",
+      live: "https://healthitude-web.onrender.com/",
+    },
+    featured: true,
+  },
 ];
 
