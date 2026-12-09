@@ -234,7 +234,7 @@ export const projects: Project[] = [
     tech: ["Next.js 16", "React 19", "TypeScript", "Payload CMS", "PostgreSQL", "Tailwind CSS"],
     links: {
       github: "https://github.com/bolajidavid25/Ticketify",
-      live: "https://ticketify-xtws.onrender.com/",
+      live: "https://ticketify-5998.onrender.com/",
     },
     featured: true,
   },
